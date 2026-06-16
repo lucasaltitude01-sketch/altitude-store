@@ -18,3 +18,4 @@ window.adicionarProduto({
         { type: "image", url: "images/bracadeira_led_01 (2).webp" }
     ]
 });
+

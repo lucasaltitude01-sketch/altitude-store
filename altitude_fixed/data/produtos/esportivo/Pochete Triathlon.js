@@ -18,3 +18,4 @@ window.adicionarProduto({
         { type: "image", url: "images/pochete_02.webp" }
     ]
 });
+

@@ -19,3 +19,4 @@ window.adicionarProduto({
         { type: "image", url: "images/bermuda_authen_01.webp" }
     ]
 });
+

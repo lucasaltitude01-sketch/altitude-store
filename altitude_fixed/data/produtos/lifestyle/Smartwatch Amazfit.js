@@ -19,3 +19,4 @@ window.adicionarProduto({
         { type: "image", url: "images/relogio_de_corrida_02.webp" }
     ]
 });
+

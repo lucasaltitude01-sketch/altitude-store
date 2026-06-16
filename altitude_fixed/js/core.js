@@ -51,3 +51,4 @@ window.carregarComponente = function(id, caminho) {
         })
         .catch(err => console.error('[Core] Erro na injeção de componente:', err));
 };
+

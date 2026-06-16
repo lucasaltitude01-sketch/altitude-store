@@ -37,3 +37,4 @@ window.BlogModule = {
         `).join('');
     }
 };
+

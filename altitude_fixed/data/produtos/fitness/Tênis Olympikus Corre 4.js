@@ -18,3 +18,4 @@ window.adicionarProduto({
         { type: "image", url: "images/tenis_olympikus_01.webp" }
     ]
 });
+

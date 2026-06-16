@@ -81,3 +81,4 @@ window.CardsModule = {
         `).join('');
     }
 };
+

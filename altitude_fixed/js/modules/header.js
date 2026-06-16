@@ -45,3 +45,4 @@ window.HeaderModule = {
         onScroll(); // Aplica estado inicial caso a página já esteja rolada
     }
 };
+

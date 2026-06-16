@@ -52,3 +52,4 @@
     
     document.head.appendChild(manifestScript);
 })();
+

@@ -14,3 +14,4 @@ window.produtos = {
 window.adicionarProduto = function(produto) {
     window.produtos.lista.push(produto);
 };
+

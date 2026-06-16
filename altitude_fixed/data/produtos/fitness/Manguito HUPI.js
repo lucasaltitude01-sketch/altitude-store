@@ -12,3 +12,4 @@ window.adicionarProduto({
         { type: "image", url: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800" }
     ]
 });
+

@@ -17,3 +17,4 @@ window.manifest = {
         './data/produtos/esportivo/Pochete Triathlon.js'
     ]
 };
+

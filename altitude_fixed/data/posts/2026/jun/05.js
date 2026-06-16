@@ -44,3 +44,4 @@ window.adicionarPost({
         </ul>
     `
 });
+

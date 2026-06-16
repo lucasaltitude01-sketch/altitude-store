@@ -20,3 +20,4 @@ Object.defineProperty(window, 'postsData', {
     get: function() { return window.posts.lista; },
     configurable: true
 });
+

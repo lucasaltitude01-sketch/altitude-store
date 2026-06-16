@@ -19,3 +19,4 @@ window.adicionarProduto({
         { type: "image", url: "images/meia_antibolha_02.webp" }
     ]
 });
+
