@@ -30,7 +30,7 @@ window.ArticleModule = {
 
         container.innerHTML = `
             <div class="post-header">
-                ${post.imagem ? `<img src="${post.imagem}" alt="${post.titulo}" loading="lazy">` : ''}
+                ${"/images/" + post.imagem ? `<img src="${"/images/" + post.imagem}" alt="${post.titulo}" loading="lazy">` : ''}
                 <h1>${post.titulo}</h1>
                 <div class="post-meta">${post.data || ''}</div>
             </div>

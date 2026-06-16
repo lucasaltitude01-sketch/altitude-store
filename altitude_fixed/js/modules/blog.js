@@ -23,7 +23,7 @@ window.BlogModule = {
         grid.innerHTML = postsArray.map(post => `
             <div class="blog-card">
                 <div class="blog-card-img-wrapper">
-                    <img src="${post.imagem || ''}" alt="${post.titulo}" loading="lazy">
+                    <img src="${"/images/" + post.imagem || ''}" alt="${post.titulo}" loading="lazy">
                 </div>
                 <div class="blog-card-content">
                     <span class="blog-card-date">${post.data || ''}</span>

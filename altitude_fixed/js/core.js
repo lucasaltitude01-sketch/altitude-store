@@ -8,7 +8,7 @@ const UICore = {
         const estrelas = this.renderStars(prod.avaliacao || 0);
         return `
             <div class="product-card">
-                <img src="${prod.imagem || 'images/favicon.png'}" alt="${prod.nome}" loading="lazy">
+                <img src="${"/images/" + prod.imagem || 'images/favicon.png'}" alt="${prod.nome}" loading="lazy">
                 <div class="product-info">
                     <h3>${prod.nome}</h3>
                     <p class="rating">${estrelas} (${prod.avaliacao || '—'})</p>

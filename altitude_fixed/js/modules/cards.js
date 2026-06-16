@@ -31,7 +31,7 @@ window.CardsModule = {
         grid.innerHTML = filtrados.map(prod => `
     <div class="product-card">
         <div class="product-img-wrapper">
-            <img src="/images/${prod.imagem}" alt="${prod.nome}" loading="lazy">
+            <img src="/images/${"/images/" + prod.imagem}" alt="${prod.nome}" loading="lazy">
         </div>
         <div class="product-info">
             <h3>${prod.nome}</h3>
@@ -67,7 +67,7 @@ window.CardsModule = {
         grid.innerHTML = lista.slice(0, 3).map(post => `
             <div class="blog-card">
                 <div class="blog-card-img-wrapper">
-                    <img src="${post.imagem || ''}" alt="${post.titulo}" loading="lazy">
+                    <img src="${"/images/" + post.imagem || ''}" alt="${post.titulo}" loading="lazy">
                 </div>
                 <div class="blog-card-content">
                     <span class="blog-card-date">${post.data || ''}</span>
