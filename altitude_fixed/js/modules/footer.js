@@ -19,7 +19,7 @@ window.FooterModule = {
         const footerBottom = document.querySelector('.footer-bottom-container p');
         if (footerBottom) {
             footerBottom.innerHTML = footerBottom.innerHTML.replace(
-                /\d{4}/,
+                //d{4}/,
                 new Date().getFullYear()
             );
         }
