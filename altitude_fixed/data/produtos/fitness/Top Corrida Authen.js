@@ -9,12 +9,12 @@ window.adicionarProduto({
         usoRecomendado: "Atividades de alto impacto (corrida, crossfit, funcional)"
     },
     descricaoCurta: "Top de alta sustentação com tecnologia Power Hold®, ideal para treinos de alto impacto como corrida e crossfit, com bolso embutido e alças retas.",
-    imagem: "..\\altitude_fixed\public\images\top_authen_02.webp",
+    imagem: "..\\altitude_fixed\images\top_authen_02.webp",
     linkAfiliado: "https://www.mercadolivre.com.br",
     avaliacao: 4.9,
     tags: ["destaque", "altaSustentacao", "mulherCorrida", "corrida", "fitness", "authen"],
     media: [
-        { type: "image", url: "..\\altitude_fixed\public\images\top_authen_01.webp" },
-        { type: "image", url: "..\\altitude_fixed\public\images\top_authen_02.webp" }
+        { type: "image", url: "..\\altitude_fixed\images\top_authen_01.webp" },
+        { type: "image", url: "..\\altitude_fixed\images\top_authen_02.webp" }
     ]
 });

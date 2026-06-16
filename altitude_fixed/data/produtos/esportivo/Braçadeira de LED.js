@@ -10,11 +10,11 @@ window.adicionarProduto({
         peso: "10g"
     },
     descricaoCurta: "Braçadeira de LED ultraleve e recarregável com faixas reflexivas, ideal para maior segurança em atividades noturnas como corrida e ciclismo.",
-    imagem: "..\\altitude_fixed\public\images\bracadeira_led_01 (1).webp",
+    imagem: "..\\altitude_fixed\images\bracadeira_led_01 (1).webp",
     linkAfiliado: "https://www.mercadolivre.com.br",
     avaliacao: 4.6,
     tags: ["segurançaNoturna", "essenciais", "segurançaNoturna", "corrida", "acessórios", "led"],
     media: [
-        { type: "image", url: "..\\altitude_fixed\public\images\bracadeira_led_01 (2).webp" }
+        { type: "image", url: "..\\altitude_fixed\images\bracadeira_led_01 (2).webp" }
     ]
 });
