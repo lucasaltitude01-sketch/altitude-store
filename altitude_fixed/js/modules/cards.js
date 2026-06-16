@@ -28,7 +28,18 @@ window.CardsModule = {
             return;
         }
 
-        grid.innerHTML = filtrados.map(prod => window.UICore.buildProductCardHtml(prod)).join('');
+        grid.innerHTML = filtrados.map(prod => `
+    <div class="product-card">
+        <div class="product-img-wrapper">
+            <img src="/images/${prod.imagem}" alt="${prod.nome}" loading="lazy">
+        </div>
+        <div class="product-info">
+            <h3>${prod.nome}</h3>
+            <p class="product-price">R$ ${prod.preco?.toFixed(2) || '0,00'}</p>
+            <button class="btn-add-cart" onclick="alert('Produto adicionado!')">Comprar</button>
+        </div>
+    </div>
+`).join('');
     },
 
     initFiltros() {

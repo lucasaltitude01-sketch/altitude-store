@@ -10,11 +10,11 @@ window.adicionarProduto({
         usoRecomendado: "Caminhada, corrida, ciclismo e patinação"
     },
     descricaoCurta: "Pochete aerodinâmica e versátil em neoprene de alta qualidade, ideal para carregar pertences com segurança durante atividades físicas.",
-    imagem: "..\\altitude_fixed\images\pochete_01.webp",
+    imagem: "images/pochete_01.webp",
     linkAfiliado: "https://www.amazon.com.br",
     avaliacao: 4.7,
     tags: ["essenciais", "segurançaNoturna", "resistenteAgua", "pochete", "corrida", "triathlon", "hidrolight", "acessórios"],
     media: [
-        { type: "image", url: "..\\altitude_fixed\images\pochete_02.webp" }
+        { type: "image", url: "images/pochete_02.webp" }
     ]
 });
