@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigo | A[l]titude</title>
+    <meta name="description" content="Leia o artigo completo no blog da A[l]titude.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+</head>
+<body>
+
+    <div id="header-container"></div>
+
+    <main>
+        <section class="blog-post-page" style="padding: 6rem 0 4rem;">
+            <div class="container">
+                <div id="postContent" class="post-container">
+                    <p style="text-align:center; color:var(--text-muted); padding:2rem;">Carregando artigo...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Dados -->
+    <script src="data/posts.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/article.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-padrao.html');
+            carregarComponente('footer-container', 'components/footer.html');
+        });
+    </script>
+</body>
+</html>

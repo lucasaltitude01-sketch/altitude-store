@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigo | A[l]titude</title>
+    <meta name="description" content="Leia o artigo completo no blog da A[l]titude.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+</head>
+<body class="has-hero">
+
+    <div id="header-container"></div>
+
+    <main class="post-page-content">
+        <div class="container" style="max-width: 800px;">
+            <article id="postContent">
+                <span id="postDate" style="color: var(--secondary); font-weight: 600; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px;"></span>
+                <h1 id="postTitle" style="font-size: 3rem; margin: 15px 0 30px; color: var(--primary-dark); line-height: 1.2;">Carregando...</h1>
+                <div id="postBody" style="font-size: 1.15rem; line-height: 1.8; color: var(--text-muted); font-family: 'Lora', serif;"></div>
+                <a href="blog.html" class="back-to-blog" style="margin-top: 3rem; display:inline-block;">← Voltar ao blog</a>
+            </article>
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Dados -->
+    <script src="data/posts.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/post-detail.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-padrao.html');
+            carregarComponente('footer-container', 'components/footer.html');
+        });
+    </script>
+</body>
+</html>

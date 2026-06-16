@@ -1,0 +1,8 @@
+{
+  "extends": ["web-recommended"],
+  "hints": {
+    "axe/name-role-value": "warning",
+    "compat-api/css": "warning",
+    "no-inline-styles": "off"
+  }
+}

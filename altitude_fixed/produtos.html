@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | A[l]titude</title>
+    <meta name="description" content="Todos os produtos fitness, lifestyle e esportivo com curadoria independente.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.seusite.com/produtos">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Produtos A[l]titude",
+      "url": "https://www.seusite.com/produtos",
+      "description": "Curadoria independente de produtos fitness e lifestyle."
+    }
+    </script>
+</head>
+<body class="has-hero">
+
+    <div id="header-container"></div>
+
+    <main>
+        <section class="page-header prod-bg">
+            <div class="container">
+                <h1>Curadoria A[l]TITUDE</h1>
+                <p>Equipamentos selecionados para sua performance.</p>
+            </div>
+        </section>
+
+        <section class="products-page">
+            <div class="container">
+                <h2 class="page-title" style="margin-bottom:2rem; font-size:1.8rem; color:var(--primary-dark);">Todos os Produtos</h2>
+                <div class="products-grid full-grid" id="allProductsGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalProdutoNome">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fechar">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-carousel">
+                    <div class="carousel-container">
+                        <button class="carousel-prev" aria-label="Anterior">&#10094;</button>
+                        <div class="carousel-slide" id="carouselSlide"></div>
+                        <button class="carousel-next" aria-label="Próximo">&#10095;</button>
+                    </div>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProdutoNome"></h2>
+                    <div class="modal-rating" id="modalProdutoRating"></div>
+                    <div class="modal-description" id="modalProdutoDescricao"></div>
+
+                    <div class="modal-specifications" id="modalProdutoEspecificacoes"></div>
+                    
+                    <div class="modal-details" id="modalProdutoDetalhes"></div>
+                    <a href="#" id="modalOfertaLink" class="btn btn-primary btn-oferta" target="_blank" rel="noopener noreferrer nofollow">Ver Oferta →</a>
+                    <p class="modal-disclaimer">*Você não paga nada a mais. Somos afiliados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dados -->
+    <script src="data/produtos.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/modal.js"></script>
+    <script src="js/modules/products.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-produtos.html');
+            carregarComponente('footer-container', 'components/footer.html');
+            // Inicializa busca após header ser injetado (o input está no header)
+            document.addEventListener('componenteCarregado', (e) => {
+                if (e.detail.id === 'header-container') {
+                    window.ProductsModule?.initSearch();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso | A[l]titude</title>
+    <meta name="description" content="Termos de uso do site A[l]titude. Leia antes de utilizar o site.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.seusite.com/termos">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+</head>
+<body>
+
+    <div id="header-container"></div>
+
+    <main class="legal-container" style="padding-top: 8rem; padding-bottom: 5rem;">
+        <div class="container">
+            <h1>Termos de Uso</h1>
+            <p>Última atualização: junho de 2026</p>
+
+            <h2>1. Aceitação dos Termos</h2>
+            <p>Ao acessar o site <strong>A[l]titude</strong>, você concorda com estes Termos de Uso. Se não concordar, por favor, não utilize o site.</p>
+
+            <h2>2. Conteúdo e Links de Afiliados</h2>
+            <p>Nosso site participa de programas de afiliados (Amazon e outros). Isso significa que, ao clicar em links de produtos e realizar uma compra, podemos receber uma comissão, sem nenhum custo adicional para você.</p>
+            <p>Todo o conteúdo é fornecido apenas para fins informativos. Não garantimos a disponibilidade, preços ou precisão das informações das lojas parceiras.</p>
+
+            <h2>3. Propriedade Intelectual</h2>
+            <p>Todo o conteúdo original (textos, logotipos, curadoria) é de nossa propriedade ou licenciado para uso. É proibida a reprodução não autorizada. Imagens de produtos pertencem às respectivas plataformas parceiras.</p>
+
+            <h2>4. Limitação de Responsabilidade</h2>
+            <p>Não nos responsabilizamos por problemas decorrentes do uso de produtos adquiridos através de nossos links, nem por atrasos ou falhas nas lojas parceiras.</p>
+
+            <h2>5. Alterações nos Termos</h2>
+            <p>Podemos modificar estes Termos a qualquer momento. Recomendamos revisar periodicamente.</p>
+
+            <h2>6. Contato</h2>
+            <p>Em caso de dúvidas, entre em contato pelo e-mail: <strong>contato@altitude.com</strong></p>
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Dados -->
+    <script src="data/posts.js"></script>
+    <script src="data/produtos.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-padrao.html');
+            carregarComponente('footer-container', 'components/footer.html');
+        });
+    </script>
+</body>
+</html>

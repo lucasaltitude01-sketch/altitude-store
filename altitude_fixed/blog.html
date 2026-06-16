@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | A[l]titude</title>
+    <meta name="description" content="Dicas, tendências e guias para sua jornada fitness e lifestyle.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.seusite.com/blog">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Blog A[l]titude",
+      "url": "https://www.seusite.com/blog",
+      "description": "Curadoria independente de produtos fitness e lifestyle.",
+      "publisher": { "@type": "Organization", "name": "A[l]titude" }
+    }
+    </script>
+</head>
+<body class="has-hero">
+
+    <div id="header-container"></div>
+
+    <main>
+        <section class="page-header blog-bg">
+            <div class="container">
+                <h1>Blog Fitness e Lifestyle</h1>
+                <p>Inspiração, conhecimento e movimento para elevar sua atitude.</p>
+            </div>
+        </section>
+
+        <section class="blog-page">
+            <div class="container">
+                <div class="full-blog-grid" id="allPostsGrid">
+                    <!-- Posts carregados dinamicamente via BlogModule -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Dados -->
+    <script src="data/posts.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/blog.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-padrao.html');
+            carregarComponente('footer-container', 'components/footer.html');
+        });
+    </script>
+</body>
+</html>

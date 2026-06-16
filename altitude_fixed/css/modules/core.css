@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-dark: #334047;
+    --secondary: #A39482;
+    --bg-light: #D1CCBD;
+    --bg-offwhite: #F8F7F5;
+    --text-dark: #1E2A2F;
+    --text-muted: #6B7A7A;
+    --white: #FFFFFF;
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --border-radius-lg: 1.5rem;
+    --border-radius-sm: 0.5rem;
+}
+
+body {
+    font-family: 'Lora', serif;
+    background-color: var(--bg-offwhite);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .logo, .nav-list a, .btn, .filter-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}

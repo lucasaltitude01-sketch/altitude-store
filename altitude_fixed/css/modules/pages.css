@@ -1,0 +1,337 @@
+/* ==========================================
+   HERO HOME
+   ========================================== */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(51, 64, 71, 0.9), rgba(30, 42, 47, 0.95)),
+                url('../images/home-bg.webp') center/cover no-repeat;
+    color: var(--white);
+    padding-top: 100px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(51,64,71,0.85), rgba(30,42,47,0.9));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    min-height: calc(100vh - 100px);
+}
+
+.hero-top-right {
+    grid-column: 2;
+    text-align: right;
+}
+
+.hero-bottom-left {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+}
+
+.hero-title { font-size: 4.5rem; line-height: 1.1; font-weight: 700; }
+.hero-description { font-size: 1.25rem; color: rgba(255,255,255,0.8); margin-bottom: 2.5rem; font-weight: 300; line-height: 1.6; }
+.hero-buttons { display: flex; gap: 1.5rem; justify-content: flex-end; }
+
+/* ==========================================
+   BENTO GRID
+   ========================================== */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 240px;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.bento-item {
+    position: relative;
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    text-decoration: none;
+    color: inherit;
+}
+
+.bento-item.large-horizontal { grid-column: span 2; }
+.bento-item.large-vertical { grid-row: span 2; }
+.bento-item.tall { grid-column: span 1; grid-row: span 2; }
+
+.bento-bg {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.85);
+    transition: var(--transition-smooth);
+}
+
+.bento-item:hover .bento-bg { transform: scale(1.05); filter: brightness(0.7); }
+.bento-content { position: relative; z-index: 2; color: var(--white); }
+.bento-tag { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--secondary); margin-bottom: 0.5rem; font-weight: 600; }
+.bento-item h3 { font-size: 1.5rem; font-weight: 600; }
+
+/* ==========================================
+   SEÇÃO DE TRANSPARÊNCIA
+   ========================================== */
+.transparency { background-color: #f8fafc; padding: 4rem 0; }
+.transparency-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.transparency-title { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; color: #0f172a; }
+.transparency-text { font-size: 1rem; line-height: 1.7; color: #475569; margin: 0; }
+
+/* ==========================================
+   GRIDS DAS PÁGINAS
+   ========================================== */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.full-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.blog-cta { margin-top: 3.5rem; text-align: center; }
+
+/* ==========================================
+   PAGE HEADER (blog, produtos)
+   ========================================== */
+.page-header {
+    position: relative;
+    padding: 140px 0 80px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920') center/cover no-repeat;
+}
+
+.page-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 0.75rem;
+    position: relative;
+    z-index: 2;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    position: relative;
+    z-index: 2;
+    opacity: 0.9;
+}
+
+/* Imagens específicas por página */
+.hero-bg {
+    background-image: linear-gradient(rgba(51,64,71,0.9), rgba(30,42,47,0.95)),
+                      url('../images/home-bg.webp');
+}
+
+.blog-bg {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                      url('https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=1920');
+}
+
+.prod-bg {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                      url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1920');
+}
+
+/* ==========================================
+   PÁGINA DE ARTIGO (post.html)
+   ========================================== */
+.post-container {
+    max-width: 800px;
+    margin: 4rem auto;
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.post-header { text-align: center; margin-bottom: 2rem; }
+
+.post-header img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.post-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+
+.post-meta {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.post-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-dark);
+}
+
+.post-content p { margin-bottom: 1.5rem; }
+
+.post-content h2 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-dark);
+}
+
+.post-content ul,
+.post-content ol {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.back-to-blog {
+    display: inline-block;
+    margin-top: 2.5rem;
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    transition: transform 0.2s;
+}
+
+.back-to-blog:hover { transform: translateX(-5px); }
+
+/* ==========================================
+   PÁGINA DE ARTIGO (post-template.html / post-detail)
+   ========================================== */
+.post-page-content { padding: 80px 0; }
+
+#postBody img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+    display: block;
+}
+
+#postBody h2 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-dark);
+}
+
+#postBody p { margin-bottom: 1.25rem; line-height: 1.8; }
+
+/* ==========================================
+   PÁGINAS LEGAIS (privacidade, termos)
+   ========================================== */
+.legal-container h1 {
+    font-size: 2.5rem;
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+
+.legal-container h2 {
+    font-size: 1.4rem;
+    color: var(--primary-dark);
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.legal-container p {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+@media (max-width: 1200px) {
+    .bento-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 220px; }
+    .bento-item.tall { grid-row: span 1; }
+    .products-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 992px) {
+    .hero-content { grid-template-columns: 1fr; }
+    .hero-top-right { grid-column: 1; text-align: left; }
+    .hero-bottom-left { grid-row: 2; }
+    .hero-title { font-size: 3.2rem; }
+    .hero-buttons { justify-content: flex-start; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); }
+    .blog-grid { grid-template-columns: 1fr; }
+    .modal-grid { grid-template-columns: 1fr; }
+    .modal-carousel { min-height: 300px; }
+    .modal-info { padding: 2rem; }
+}
+
+@media (max-width: 768px) {
+    .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+    section, .section, .products-banner, .blog-highlight { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+    .hero-buttons { flex-direction: column; gap: 1rem; }
+    .section-header, .banner-header { margin-bottom: 2rem; }
+    .bento-grid { grid-template-columns: 1fr; grid-auto-rows: 200px; }
+    .bento-item.large-horizontal { grid-column: span 1; }
+    .products-grid { grid-template-columns: 1fr; }
+    .footer-container { flex-direction: column; gap: 2.5rem; }
+    .footer-bottom-container { flex-direction: column; text-align: center; }
+    .post-container { padding: 1.5rem; margin: 2rem 1rem; }
+    .post-header h1 { font-size: 2rem; }
+    .hero-title { font-size: 2.8rem; }
+}
+
+@media (max-width: 480px) {
+    .search-bar {
+        border-radius: 12px;
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+        border: none;
+        gap: 0.5rem;
+    }
+    .search-input {
+        background: #fff;
+        border-radius: 8px;
+        padding: 1rem;
+        border: 1px solid rgba(0,0,0,0.08);
+    }
+    .btn-search { padding: 1rem; border-radius: 8px; width: 100%; }
+    .hero-title { font-size: 2.2rem; }
+    .section-title { font-size: 1.9rem; }
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A[l]titude - Movimento com Propósito</title>
+    <meta name="description" content="Produtos fitness, lifestyle e esportivo com curadoria independente. Links de afiliado que não aumentam seu preço.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="A[l]titude">
+    <meta property="og:description" content="Equipamentos e acessórios para elevar sua atitude.">
+    <meta property="og:image" content="https://www.seusite.com/images/og-image.jpg">
+
+    <!-- SEO -->
+    <meta name="author" content="A[l]titude">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.seusite.com/">
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules/pages.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "A[l]titude",
+      "url": "https://www.seusite.com",
+      "logo": "https://www.seusite.com/images/favicon.png",
+      "description": "Curadoria independente de produtos fitness e lifestyle.",
+      "sameAs": ["https://www.instagram.com/seuperfil", "https://www.facebook.com/seuperfil"]
+    }
+    </script>
+</head>
+<body class="has-hero">
+
+    <div id="header-container"></div>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero hero-bg" style="background: url('../images/home-bg.webp') center/cover no-repeat;">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-top-right">
+                    <p class="hero-description">Curadoria premium de produtos fitness, lifestyle e esportiva.</p>
+                    <div class="hero-buttons">
+                        <a href="produtos.html" class="btn btn-primary">Ver Curadoria</a>
+                    </div>
+                </div>
+                <div class="hero-bottom-left">
+                    <h1 class="hero-title">Curadoria<br>Premium Fitness</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorias Bento -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span style="font-family:'Montserrat'; font-size:0.8rem; text-transform:uppercase; color:var(--secondary); font-weight:600; letter-spacing:0.1em;">Curadoria Exclusiva</span>
+                    <h2 class="section-title">Explore por Categorias</h2>
+                    <p class="section-subtitle">Equipamentos selecionados para elevar seu rendimento e estilo.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <a href="produtos.html?categoria=fitness" class="bento-item large-horizontal">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800" alt="Treino" class="bento-bg">
+                        <div class="bento-content">
+                            <div class="bento-tag">Alta Performance</div>
+                            <h3>Fitness & Treino</h3>
+                        </div>
+                    </a>
+
+                    <a href="produtos.html?categoria=outdoor" class="bento-item large-vertical">
+                        <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=800" alt="Outdoor" class="bento-bg">
+                        <div class="bento-content">
+                            <div class="bento-tag">Estilo de Vida</div>
+                            <h3>Equipamentos Outdoor</h3>
+                        </div>
+                    </a>
+
+                    <a href="produtos.html?categoria=lifestyle" class="bento-item tall">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800" alt="Lifestyle" class="bento-bg">
+                        <div class="bento-content">
+                            <div class="bento-tag">Mente & Corpo</div>
+                            <h3>Lifestyle</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transparência -->
+        <section class="transparency">
+            <div class="container">
+                <div class="transparency-inner">
+                    <h2 class="transparency-title">Transparência</h2>
+                    <p class="transparency-text">
+                        Somos um site de afiliados. Todos os links nesta página são de parceiros.
+                        Isso significa que, ao clicar e comprar, você não paga nada a mais e ainda
+                        ajuda a manter nossa curadoria ativa. Só recomendamos produtos bem avaliados.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos em Destaque -->
+        <section class="products-banner">
+            <div class="container">
+                <div class="banner-header">
+                    <h2 class="section-title">Produtos em Destaque</h2>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="destaque">Destaques</button>
+                        <button class="filter-btn" data-filter="novidade">Novidades</button>
+                        <button class="filter-btn" data-filter="melhorAvaliacao">Melhores Avaliações</button>
+                    </div>
+                </div>
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Blog Destaque -->
+        <section class="blog-highlight">
+            <div class="container">
+                <h2 class="section-title">Últimas do Blog</h2>
+                <p class="section-subtitle">Dicas, tendências e guias para elevar sua atitude.</p>
+                <div class="blog-grid" id="blogGrid"></div>
+                <div class="blog-cta">
+                    <a href="blog.html" class="btn btn-outline-dark">Ver todos os posts →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalProdutoNome">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fechar">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-carousel">
+                    <div class="carousel-container">
+                        <button class="carousel-prev" aria-label="Anterior">&#10094;</button>
+                        <div class="carousel-slide" id="carouselSlide"></div>
+                        <button class="carousel-next" aria-label="Próximo">&#10095;</button>
+                    </div>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProdutoNome"></h2>
+                    <div class="modal-rating" id="modalProdutoRating"></div>
+                    <div class="modal-description" id="modalProdutoDescricao"></div>
+
+                    <div class="modal-specifications" id="modalProdutoEspecificacoes"></div>
+                    
+                    <div class="modal-details" id="modalProdutoDetalhes"></div>
+                    <a href="#" id="modalOfertaLink" class="btn btn-primary btn-oferta" target="_blank" rel="noopener noreferrer nofollow">Ver Oferta →</a>
+                    <p class="modal-disclaimer">*Você não paga nada a mais. Somos afiliados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dados -->
+    <script src="data/posts.js"></script>
+    <script src="data/produtos.js"></script>
+
+    <!-- Core -->
+    <script src="js/core.js"></script>
+    <script src="js/loader.js"></script>
+
+    <!-- Módulos -->
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/modal.js"></script>
+    <script src="js/modules/cards.js"></script>
+    <script src="js/modules/blog.js"></script>
+    <script src="js/modules/products.js"></script>
+
+    <!-- Orquestrador -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarComponente('header-container', 'components/header-padrao.html');
+            carregarComponente('footer-container', 'components/footer.html');
+        });
+    </script>
+</body>
+</html>
